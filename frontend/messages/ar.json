@@ -1,0 +1,10 @@
+{
+  "app": {
+    "title": "ميزان"
+  },
+  "nav": {
+    "dashboard": "لوحة القيادة",
+    "simulator": "المحاكي",
+    "allocation": "التوزيع"
+  }
+}

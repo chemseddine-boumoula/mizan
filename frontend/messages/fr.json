@@ -1,0 +1,10 @@
+{
+  "app": {
+    "title": "MIZAN"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "simulator": "Simulateur",
+    "allocation": "Allocation"
+  }
+}

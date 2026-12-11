@@ -1,0 +1,33 @@
+# Owner: BE
+
+# Default fallback
+* @chemseddine-boumoula
+
+# Root & Repository Configuration
+/.gitignore @chemseddine-boumoula
+/.env.example @chemseddine-boumoula
+/docker-compose.yml @chemseddine-boumoula
+/TEAM.md @chemseddine-boumoula
+/.github/CODEOWNERS @chemseddine-boumoula
+/README.md @dp-user @chemseddine-boumoula
+
+# Backend (BE)
+/backend/ @chemseddine-boumoula
+/scripts/ @chemseddine-boumoula
+/docs/api-contract.md @chemseddine-boumoula
+/docs/openapi.json @chemseddine-boumoula
+/iot/ @chemseddine-boumoula
+
+# AI / ML Services (AI)
+/backend/app/services/ @ai-user
+
+# Shared Tests (BE + AI)
+/backend/tests/ @chemseddine-boumoula @ai-user
+
+# Frontend (FE)
+/frontend/ @fe-user
+
+# Data & Presentation (DP)
+/data/ @dp-user
+/docs/demo-script.md @dp-user
+/docs/slides/ @dp-user
